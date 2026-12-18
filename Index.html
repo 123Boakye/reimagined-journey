@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelVault | Download Indie Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">PixelVault</a>
+      <button id="menu-btn" aria-label="Toggle Menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html" class="active">Games</a></li>
+        <li><a href="request.html">Request a Game</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Free Indie Games</h1>
+      <p>Safe, fast, direct downloads for PC.</p>
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="action">Action</button>
+        <button class="filter-btn" data-category="puzzle">Puzzle</button>
+      </div>
+    </section>
+
+    <section class="game-grid">
+      <article class="game-card" data-category="action">
+        <img src="https://placehold.co" alt="Cyber Run game cover art">
+        <h2>Cyber Run</h2>
+        <p>Fast-paced neon platformer.</p>
+        <a href="#" class="btn" download>Download (120 MB)</a>
+      </article>
+
+      <article class="game-card" data-category="action">
+        <img src="images/spiderman miles-morales.jpg" alt="Spider Mam: Miles Morales cover art">
+        <h2>MSpider-Man: Miles Morales</h2>
+        <p>Experience the rise of Miles Morales as he masters incredible new powers.</p>
+        <a href="https://steampowered.com" class="btn" download>Download (85 MB)</a>
+      </article>
+
+      <article class="game-card" data-category="action">
+        <img src="https://placehold.co" alt="Space Drift game cover art">
+        <h2>Space Drift</h2>
+        <p>Retro arcade asteroid shooter.</p>
+        <a href="#" class="btn" download>Download (60 MB)</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PixelVault Games</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

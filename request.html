@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelVault | Request a Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">PixelVault</a>
+      <button id="menu-btn" aria-label="Toggle Menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Games</a></li>
+        <li><a href="request.html" class="active">Request a Game</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h1>Request a Game</h1>
+      <p>Can't find a title? Suggest one below.</p>
+      <form id="request-form" novalidate>
+        <label for="username">Your Name</label>
+        <input type="text" id="username" required>
+
+        <label for="gametitle">Game Title</label>
+        <input type="text" id="gametitle" required>
+
+        <button type="submit" class="btn">Submit Request</button>
+        <p id="form-msg" role="alert"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PixelVault Games</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
